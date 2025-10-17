@@ -3,13 +3,14 @@ console.log("Hello, World!");
 prompt("What is your name?");
 prompt("What is your favorit color?");
 
-let name = "Emily";
-let age = 42;
+let firstName = "Emily";
+let age = "42";
 let favoritecolor = "green";
-console.log(name);
+console.log(firstName);
 console.log(age);
 console.log(favoritecolor);                     
-console.log("My name is " + name + ", I am " + age + " years old, and my favorite color is " + favoritecolor + ".");
+
+console.log(`My name is ${firstName}, I am ${age} years old, and my favorite color is ${favoritecolor}.`);
 
 //uträkningar
 let x = 24;
